@@ -1,12 +1,12 @@
 {
-    "version": "1.7.0-beta3",
+    "version": "1.7.1-beta1",
     "description": "Open source voice labeling application",
     "homepage": "https://github.com/sdercolin/vlabeler/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sdercolin/vlabeler/releases/download/1.7.0-beta3/vlabeler-1.7.0-beta3-win64.zip",
-            "hash": "ed99966cf00be5096ae63ff182b86bc5a1111c029cef36a61635aca742cdab58"
+            "url": "https://github.com/sdercolin/vlabeler/releases/download/1.7.1-beta1/vlabeler-1.7.1-beta1-win64.zip",
+            "hash": "760e42be327eaa83c7c955f32f3c3e7024794821365621f78166d436c04ffbf6"
         }
     },
     "bin": "vLabeler.exe",
