@@ -1,16 +1,16 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "description": "A desktop workspace for managing, installing, and synchronizing Skills and MCP Servers across AI agents.",
     "homepage": "https://github.com/konnga/skill-buddy",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/konnga/skill-buddy/releases/download/v0.2.1/SkillBuddy-v0.2.1-windows-x64.zip",
-            "hash": "a0168a4ad08ecc51684d0238d970b843bb5dcde8f8952c883ee00f66c587d123"
+            "url": "https://github.com/konnga/skill-buddy/releases/download/v0.2.2/SkillBuddy-v0.2.2-windows-x64.zip",
+            "hash": "fc8aed0ab07b068552337796a54948fad9e772fb29ca465890226e14ec858814"
         },
         "arm64": {
-            "url": "https://github.com/konnga/skill-buddy/releases/download/v0.2.1/SkillBuddy-v0.2.1-windows-arm64.zip",
-            "hash": "acbc4b56cb8ff85773678895cf7acb2e9464c87b902772be991b65c75efd79e3"
+            "url": "https://github.com/konnga/skill-buddy/releases/download/v0.2.2/SkillBuddy-v0.2.2-windows-arm64.zip",
+            "hash": "872bbd7d29fc458a19ac676cafc5033a250227595d0eed8b0f5743804328e28b"
         }
     },
     "shortcuts": [
